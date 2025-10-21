@@ -1,0 +1,6 @@
+// Simple variable assignment
+int n = 42;
+char c = 'A';
+/*
+multiline
+*/
